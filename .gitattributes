@@ -1,0 +1,31 @@
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.cs text eol=lf
+*.ini text eol=lf
+*.uproject text eol=lf
+*.uplugin text eol=lf
+*.ps1 text eol=crlf
+
+# Unreal binary assets cannot be merged as text. (Stored as plain git objects, no LFS.)
+*.uasset binary
+*.umap binary
+/AssetParts/**/*.part[0-9][0-9] binary
+
+# Source art and audio.
+*.fbx binary
+*.blend binary
+*.psd binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.tiff binary
+*.tga binary
+*.exr binary
+*.hdr binary
+*.glb binary
+*.wav binary
+*.flac binary
+*.mp4 binary
+*.mov binary
